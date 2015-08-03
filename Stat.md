@@ -22,5 +22,5 @@ stats possible to put points in when leveling up, more important than [Secondary
 
 - **HP**
  - HP of the character, when it reaches 0, character dies.
-- **Movement speed*
+- **Movement speed**
  - Increases the speed character moves in.
